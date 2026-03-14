@@ -3,11 +3,19 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ============================================================
+   INNOVISTA SOLUTIONS — Industrial-Tech Design System
+   Dark Navy + Cyan Accent
+   ============================================================ */
+
 @theme inline {
+  /* Radius */
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+
+  /* Semantic color mappings */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -42,84 +50,127 @@
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
+/* ============================================================
+   DARK NAVY THEME (default — always dark)
+   ============================================================ */
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+  --radius: 0.5rem;
+
+  /* Innovista Navy Palette */
+  --navy-950: oklch(13% 0.055 242);
+  --navy-900: oklch(17% 0.065 242);
+  --navy-800: oklch(22% 0.07 242);
+  --navy-700: oklch(28% 0.075 242);
+  --navy-600: oklch(35% 0.075 242);
+
+  /* Innovista Cyan Palette */
+  --cyan-bright: oklch(78% 0.17 196);
+  --cyan-mid: oklch(68% 0.19 196);
+  --cyan-deep: oklch(58% 0.18 196);
+
+  /* Green accent (logo) */
+  --green-brand: oklch(68% 0.22 145);
+
+  /* Semantic tokens */
+  --background: var(--navy-950);
+  --foreground: oklch(95% 0.01 242);
+  --card: var(--navy-900);
+  --card-foreground: oklch(95% 0.01 242);
+  --popover: var(--navy-800);
+  --popover-foreground: oklch(95% 0.01 242);
+  --primary: var(--cyan-bright);
+  --primary-foreground: oklch(13% 0.055 242);
+  --secondary: var(--navy-800);
+  --secondary-foreground: oklch(85% 0.02 242);
+  --muted: var(--navy-800);
+  --muted-foreground: oklch(62% 0.04 242);
+  --accent: var(--cyan-bright);
+  --accent-foreground: oklch(13% 0.055 242);
+  --destructive: oklch(58% 0.22 25);
+  --destructive-foreground: oklch(95% 0.01 242);
+  --border: oklch(28% 0.05 242);
+  --input: oklch(22% 0.06 242);
+  --ring: var(--cyan-bright);
+
+  /* Charts */
+  --chart-1: var(--cyan-bright);
+  --chart-2: var(--green-brand);
+  --chart-3: oklch(68% 0.18 270);
+  --chart-4: oklch(75% 0.15 60);
+  --chart-5: oklch(65% 0.2 310);
+
+  /* Sidebar */
+  --sidebar: var(--navy-900);
+  --sidebar-foreground: oklch(90% 0.02 242);
+  --sidebar-primary: var(--cyan-bright);
+  --sidebar-primary-foreground: oklch(13% 0.055 242);
+  --sidebar-accent: var(--navy-800);
+  --sidebar-accent-foreground: oklch(90% 0.02 242);
+  --sidebar-border: oklch(28% 0.05 242);
+  --sidebar-ring: var(--cyan-bright);
 }
 
+/* Keep dark class consistent */
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  --background: var(--navy-950);
+  --foreground: oklch(95% 0.01 242);
+  --card: var(--navy-900);
+  --card-foreground: oklch(95% 0.01 242);
+  --popover: var(--navy-800);
+  --popover-foreground: oklch(95% 0.01 242);
+  --primary: var(--cyan-bright);
+  --primary-foreground: oklch(13% 0.055 242);
+  --secondary: var(--navy-800);
+  --secondary-foreground: oklch(85% 0.02 242);
+  --muted: var(--navy-800);
+  --muted-foreground: oklch(62% 0.04 242);
+  --accent: var(--cyan-bright);
+  --accent-foreground: oklch(13% 0.055 242);
+  --destructive: oklch(58% 0.22 25);
+  --destructive-foreground: oklch(95% 0.01 242);
+  --border: oklch(28% 0.05 242);
+  --input: oklch(22% 0.06 242);
+  --ring: var(--cyan-bright);
+  --chart-1: var(--cyan-bright);
+  --chart-2: var(--green-brand);
+  --chart-3: oklch(68% 0.18 270);
+  --chart-4: oklch(75% 0.15 60);
+  --chart-5: oklch(65% 0.2 310);
+  --sidebar: var(--navy-900);
+  --sidebar-foreground: oklch(90% 0.02 242);
+  --sidebar-primary: var(--cyan-bright);
+  --sidebar-primary-foreground: oklch(13% 0.055 242);
+  --sidebar-accent: var(--navy-800);
+  --sidebar-accent-foreground: oklch(90% 0.02 242);
+  --sidebar-border: oklch(28% 0.05 242);
+  --sidebar-ring: var(--cyan-bright);
 }
 
+/* ============================================================
+   BASE LAYER
+   ============================================================ */
 @layer base {
   * {
     @apply border-border outline-ring/50;
+    box-sizing: border-box;
   }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-family: "Inter", system-ui, sans-serif;
   }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Inter", system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
   [type="button"]:not(:disabled),
@@ -131,27 +182,22 @@
   input[type="radio"]:not(:disabled) {
     @apply cursor-pointer;
   }
+
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: oklch(17% 0.065 242); }
+  ::-webkit-scrollbar-thumb { background: oklch(35% 0.075 242); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: oklch(78% 0.17 196); }
 }
 
+/* ============================================================
+   COMPONENT LAYER
+   ============================================================ */
 @layer components {
-  /**
-   * Custom container utility that centers content and adds responsive padding.
-   *
-   * This overrides Tailwind's default container behavior to:
-   * - Auto-center content (mx-auto)
-   * - Add responsive horizontal padding
-   * - Set max-width for large screens
-   *
-   * Usage: <div className="container">...</div>
-   *
-   * For custom widths, use max-w-* utilities directly:
-   * <div className="max-w-6xl mx-auto px-4">...</div>
-   */
   .container {
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-    padding-left: 1rem; /* 16px - mobile padding */
+    padding-left: 1rem;
     padding-right: 1rem;
   }
 
@@ -161,17 +207,191 @@
   }
 
   @media (min-width: 640px) {
-    .container {
-      padding-left: 1.5rem; /* 24px - tablet padding */
-      padding-right: 1.5rem;
-    }
+    .container { padding-left: 1.5rem; padding-right: 1.5rem; }
+  }
+  @media (min-width: 1024px) {
+    .container { padding-left: 2rem; padding-right: 2rem; max-width: 1280px; }
   }
 
-  @media (min-width: 1024px) {
-    .container {
-      padding-left: 2rem; /* 32px - desktop padding */
-      padding-right: 2rem;
-      max-width: 1280px; /* Standard content width */
-    }
+  /* Glass panel */
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 0.75rem;
   }
+
+  /* Grid background overlay */
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(0, 210, 230, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 210, 230, 0.035) 1px, transparent 1px);
+    background-size: 52px 52px;
+  }
+
+  /* Monospace label */
+  .mono-label {
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+    font-size: 0.68rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: oklch(78% 0.17 196);
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    background: linear-gradient(135deg, oklch(78% 0.17 196) 0%, oklch(85% 0.14 196) 50%, oklch(68% 0.22 145) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Warning badge */
+  .warning-badge {
+    background: rgba(220, 38, 38, 0.12);
+    border: 1px solid rgba(220, 38, 38, 0.35);
+    color: oklch(72% 0.18 25);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.15rem 0.45rem;
+    border-radius: 0.2rem;
+    display: inline-block;
+  }
+
+  /* Metric card */
+  .metric-card {
+    background: linear-gradient(135deg, rgba(0, 210, 230, 0.07) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(0, 210, 230, 0.18);
+    border-radius: 0.75rem;
+  }
+
+  /* Value section (long-form content) */
+  .value-section {
+    border-left: 3px solid oklch(78% 0.17 196);
+    padding-left: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  /* Step badge */
+  .step-badge {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: linear-gradient(135deg, oklch(78% 0.17 196), oklch(58% 0.18 196));
+    color: oklch(13% 0.055 242);
+    font-weight: 800;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  /* Cyan glow effect */
+  .cyan-glow {
+    box-shadow: 0 0 40px rgba(0, 210, 230, 0.12), 0 0 80px rgba(0, 210, 230, 0.06);
+  }
+
+  /* Section divider */
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, oklch(78% 0.17 196), transparent);
+    opacity: 0.25;
+  }
+
+  /* Primary CTA button */
+  .btn-primary {
+    background: linear-gradient(135deg, oklch(78% 0.17 196), oklch(58% 0.18 196));
+    color: oklch(13% 0.055 242);
+    font-weight: 700;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.75rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+  }
+  .btn-primary:hover {
+    background: linear-gradient(135deg, oklch(85% 0.14 196), oklch(68% 0.19 196));
+    transform: translateY(-1px);
+    box-shadow: 0 8px 28px rgba(0, 210, 230, 0.28);
+  }
+
+  /* Outline CTA button */
+  .btn-outline {
+    background: transparent;
+    color: oklch(78% 0.17 196);
+    font-weight: 600;
+    font-size: 0.875rem;
+    letter-spacing: 0.04em;
+    padding: 0.75rem 1.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid oklch(78% 0.17 196);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+  }
+  .btn-outline:hover {
+    background: rgba(0, 210, 230, 0.08);
+    transform: translateY(-1px);
+  }
+
+  /* Nav link */
+  .nav-link {
+    color: oklch(78% 0.03 242);
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: color 0.2s;
+    text-decoration: none;
+  }
+  .nav-link:hover { color: oklch(78% 0.17 196); }
+  .nav-link.active { color: oklch(78% 0.17 196); }
 }
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes pulseCyan {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(0, 210, 230, 0.35); }
+  50%       { box-shadow: 0 0 0 8px rgba(0, 210, 230, 0); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.animate-fade-in-up  { animation: fadeInUp 0.6s ease-out forwards; }
+.animate-fade-in     { animation: fadeIn 0.4s ease-out forwards; }
+.animate-pulse-cyan  { animation: pulseCyan 2s infinite; }
+.animate-blink       { animation: blink 1s step-end infinite; }
+.animate-slide-right { animation: slideInRight 0.4s ease-out forwards; }
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
